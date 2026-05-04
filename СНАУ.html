@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Охтирський фаховий коледж</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+    <h1>ОФК</h1>
+    <nav>
+        <ul>
+            <li><a href="#home">Головна</a></li>
+            <li><a href="#about">Про нас</a></li>
+            <li><a href="#courses">Спеціальності</a></li>
+            <li><a href="#apply">Вступ</a></li>
+            <li><a href="#contacts">Контакти</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="section home">
+    <div class="hero">
+        <h2 class="fade-up">Майбутнє починається тут</h2>
+        <p class="fade-up delay">Охтирський фаховий коледж</p>
+        <button onclick="scrollToSection('apply')" class="glass-btn fade-up delay2">Подати заявку</button>
+    </div>
+</section>
+
+<section id="about" class="section about fade-section">
+    <h2>Про коледж</h2>
+    <p>Сучасний навчальний заклад з інноваційними підходами до освіти.</p>
+</section>
+
+<section id="courses" class="section courses fade-section">
+    <h2>Спеціальності</h2>
+    <div class="cards">
+        <div class="card">ІТ</div>
+        <div class="card">Економіка</div>
+        <div class="card">Право</div>
+        <div class="card">Менеджмент</div>
+    </div>
+</section>
+
+<!-- ФОРМА -->
+<section id="apply" class="section apply fade-section">
+    <h2>Вступ до коледжу</h2>
+
+    <form id="applyForm" class="form">
+        <input type="text" placeholder="ПІБ" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Телефон" required>
+
+        <select required>
+            <option value="">Оберіть спеціальність</option>
+            <option>ІТ</option>
+            <option>Економіка</option>
+            <option>Право</option>
+        </select>
+
+        <button type="submit" class="glass-btn">Відправити</button>
+        <p id="formMessage"></p>
+    </form>
+</section>
+
+<section id="contacts" class="section contacts fade-section">
+    <h2>Контакти</h2>
+    <p>м. Охтирка</p>
+</section>
+
+<script src="script.js"></script>
+<nav>
+    <ul>
+        <li><a href="#home">Головна</a></li>
+        <li><a href="#about">Про нас</a></li>
+        <li><a href="#courses">Спеціальності</a></li>
+        <li><a href="#apply">Вступ</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+    </ul>
+</nav>
+</body>
+</html>
